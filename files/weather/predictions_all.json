@@ -1,6 +1,6 @@
 {
-  "date_str": "2026-12-04 18:00",
-  "run_time": "2026-12-04 20:36",
+  "date_str": "2026-12-05 00:00",
+  "run_time": "2026-12-05 06:02",
   "current": {
     "status": "unavailable",
     "reason": "no forecast hour carries the sources expected at its lead; the combined model cannot be applied to any of them. Publishing nothing instead."
